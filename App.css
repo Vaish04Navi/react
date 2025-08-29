@@ -1,0 +1,76 @@
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  background: #f8f9fa; /* light grey background */
+  color: #333;
+}
+
+header {
+  text-align: center;
+  padding: 20px;
+  background: #1e1e2f; /* dark navy */
+  color: #ffccd5; /* soft pink */
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.back {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  padding: 8px 16px;
+  border: none;
+  background: #ff4d6d; /* bold pink button */
+  color: #fff;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.back:hover {
+  background: #e63956; /* darker on hover */
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  height: 150px;
+  object-fit: contain;
+  margin-bottom: 12px;
+}
+
+.details {
+  padding: 30px;
+  text-align: center;
+  background: #fff;
+  max-width: 800px;
+  margin: 20px auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.details img {
+  height: 250px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
